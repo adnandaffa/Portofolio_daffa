@@ -503,7 +503,10 @@ document.addEventListener('DOMContentLoaded', () => {
   if (discussSimilarBtn) {
     discussSimilarBtn.addEventListener('click', () => {
       closeProjectModal();
-      openContactModal();
+      const contactSectionEl = document.getElementById('contact-section');
+      if (contactSectionEl) {
+        contactSectionEl.scrollIntoView({ behavior: 'smooth' });
+      }
     });
   }
 

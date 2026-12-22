@@ -1,0 +1,784 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PORTO Dzaki Adnandaffa | Portfolio</title>
+  <meta name="description" content="Portofolio Full Stack Developer &amp; Product Designer oleh Matthew. Layanan pembuatan web, aplikasi, dan design system." />
+
+  <!-- Google Fonts: Anton & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <!-- GSAP & ScrollTrigger (deferred) -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <!-- 1. Floating Top Navigation Bar -->
+  <header class="site-header">
+    <nav class="nav-pill" aria-label="Navigasi utama">
+      <a href="#hero" class="brand-link">
+        <span class="brand-mark" aria-hidden="true">
+          <img src="assets/img/logo.png" alt="" width="36" height="36" class="brand-logo-img" />
+        </span>
+        <span class="brand-text">
+          <span class="brand-prefix">PORTO</span>
+          <span class="brand-name">Dzaki Adnandaffa</span>
+        </span>
+      </a>
+
+      <div class="nav-links" id="desktopNav">
+                                        <a href="#works" class="nav-link">
+              PRODUCT            </a>
+                                        <span class="nav-sep" aria-hidden="true">/</span>
+                                <a href="#experience" class="nav-link">
+              EXPERIENCE            </a>
+                                        <span class="nav-sep" aria-hidden="true">/</span>
+                                <a href="#contact-section" class="nav-link">
+              CONTACT            </a>
+                                        <span class="nav-sep" aria-hidden="true">/</span>
+                                <a href="#about" class="nav-link">
+              ABOUT ME            </a>
+                        </div>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobileMenuToggle"
+          aria-label="Buka menu navigasi"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <div class="mobile-drawer-inner">
+                              <a href="#works" class="mobile-nav-item">
+              PRODUCT            </a>
+                                        <a href="#experience" class="mobile-nav-item">
+              EXPERIENCE            </a>
+                                        <a href="#contact-section" class="mobile-nav-item">
+              CONTACT            </a>
+                                        <a href="#about" class="mobile-nav-item">
+              ABOUT ME            </a>
+                        </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="hero-circle hero-circle-1" aria-hidden="true"></div>
+      <div class="hero-circle hero-circle-2" aria-hidden="true"></div>
+      <div class="hero-circle hero-circle-3" aria-hidden="true"></div>
+
+      <div class="container hero-top">
+        <div class="hero-role">
+          <p class="text-mask"><span class="text-mask-inner js-hero-mask">Freelance</span></p>
+          <p class="text-mask"><span class="text-mask-inner js-hero-mask">Web App Developer, Fotographer, videographer &amp; Editor</span></p>
+        </div>
+      </div>
+
+      <div class="hero-stage">
+        <div class="marquee-wrapper" aria-hidden="true">
+          <div class="marquee-track marquee-slow">
+            <span class="font-display hero-marquee-text">
+              Fotographer • Videographer • Editor • Web Developer •            </span>
+            <span class="font-display hero-marquee-text">
+              Fotographer • Videographer • Editor • Web Developer •            </span>
+          </div>
+        </div>
+
+        <h1 class="sr-only">Code by Matthew, Freelance Full Stack Web and App Developer</h1>
+
+        <div class="hero-portrait-wrap js-hero-portrait">
+          <div class="hero-portrait-frame">
+            <img
+              src="data/foto_me.png"
+              alt="Dzaki Adnandaffa"
+              width="900"
+              height="1200"
+              fetchpriority="high"
+              class="hero-portrait-img"
+              onerror="this.onerror=null;this.src='https://placehold.co/600x800/111111/ffffff?text=MATTHEW';"
+            />
+            <div class="hero-portrait-vignette" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container hero-bottom">
+        <a href="#about" class="scroll-down-btn gsap-magnetic js-hero-fade">
+          <span>Scroll down</span>
+          <svg class="scroll-down-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="12" y1="5" x2="12" y2="19" />
+            <polyline points="19 12 12 19 5 12" />
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- 3. Section 02/05 : /ABOUT -->
+    <section id="about" class="about-section">
+      <div class="container">
+        <div class="section-index-row">
+          <span class="section-index">02/05</span>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-left js-reveal-about">
+            <h2 class="font-display section-display-title text-white text-mask">
+              <span class="text-mask-inner js-text-mask">ABOUT ME</span>
+            </h2>
+            <div class="about-arrow" aria-hidden="true">
+              <svg width="72" height="72" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="19" x2="19" y2="5" />
+                <polyline points="9 5 19 5 19 15" />
+              </svg>
+            </div>
+          </div>
+
+          <div class="about-right js-reveal-about">
+            <p class="about-bio">
+              &ldquo;Saya adalah seorang Freelance Web App Developer, Fotografer, Videografer, dan Editor yang memadukan presisi teknis dengan kepekaan visual untuk menghadirkan solusi digital dan cerita visual dalam satu kesatuan. Ia berfokus membangun aplikasi web yang fungsional, responsif, dan modern, sekaligus mengabadikan momen serta mengolahnya menjadi karya foto dan video yang berkarakter. Dengan kombinasi logika pemrograman dan rasa estetika yang kuat, ia membantu brand, komunitas, maupun individu tampil lebih menonjol melalui sistem digital yang rapi serta visual yang memikat.&rdquo;
+            </p>
+            <div class="about-status-wrap">
+              <p class="about-status">
+                CURRENTLY PURSUING MY STUDIES AT UNIVERSITAS AMIKOM YOGYAKARTA.              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Marquee Ticker Banner -->
+    <div class="ticker-banner marquee-wrapper" aria-hidden="true">
+      <div class="marquee-track marquee-fast">
+        <span class="font-display ticker-text">PORTOFOLIO * DZAKI ADNANDAFFA *</span>
+        <span class="font-display ticker-text">PORTOFOLIO * DZAKI ADNANDAFFA *</span>
+        <span class="font-display ticker-text">PORTOFOLIO * DZAKI ADNANDAFFA *</span>
+      </div>
+    </div>
+
+    <!-- 5. Section 03/05 : /WORKS -->
+    <section id="works" class="works-section">
+      <div class="container">
+        <div class="section-index-row works-index-row">
+          <span class="section-index section-index-dark">03/05</span>
+        </div>
+
+        <div class="works-header">
+          <div class="works-header-copy js-reveal-works">
+            <h2 class="font-display section-display-title text-ink text-mask">
+              <span class="text-mask-inner js-text-mask">WORKS</span>
+            </h2>
+            <p class="works-intro">
+              Dzaki Adnandaffa  nilai nyata di setiap proyek, konsisten melampaui ekspektasi klien dan menaikkan standar baru di dunia freelance design &amp; development.            </p>
+          </div>
+        </div>
+
+        <div class="carousel-toolbar">
+          <span class="carousel-label">SELECTED WORKS</span>
+          <div class="carousel-controls">
+            <button type="button" id="prevWorkBtn" class="btn-icon-circle gsap-magnetic" aria-label="Proyek sebelumnya">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="15 18 9 12 15 6" />
+              </svg>
+            </button>
+            <button type="button" id="nextWorkBtn" class="btn-icon-circle gsap-magnetic" aria-label="Proyek berikutnya">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="9 18 15 12 9 6" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div id="worksCarousel" class="works-carousel no-scrollbar">
+          <div id="worksMarqueeTrack" class="works-marquee-track">
+                                          <article class="work-card" data-project-index="0">
+                  <button
+                    type="button"
+                    class="work-card-trigger"
+                    data-open-project="0"
+                                        aria-label="Lihat detail proyek Fotographer"
+                  >
+                    <div class="work-card-media">
+                      <img
+                        src="data/foto_kmr.jpeg"
+                        alt="Fotographer"
+                        width="900"
+                        height="675"
+                        loading="lazy"
+                        class="work-card-img"
+                        onerror="this.onerror=null;this.src='https://placehold.co/800x600/e5e5e5/111111?text=Fotographer';"
+                      />
+                      <span class="work-card-badge">01</span>
+                      <div class="work-card-overlay" aria-hidden="true">
+                        <div class="work-card-arrow">
+                          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="7" y1="17" x2="17" y2="7" />
+                            <polyline points="7 7 17 7 17 17" />
+                          </svg>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="work-card-meta">
+                      <h3 class="font-display work-card-title">Fotographer</h3>
+                      <div class="work-card-sub">
+                        <span>Fotographer</span>
+                        <span aria-hidden="true">&bull;</span>
+                        <span>2024-Now</span>
+                      </div>
+                    </div>
+                  </button>
+                </article>
+                              <article class="work-card" data-project-index="1">
+                  <button
+                    type="button"
+                    class="work-card-trigger"
+                    data-open-project="1"
+                                        aria-label="Lihat detail proyek Videogapher &amp; Editor"
+                  >
+                    <div class="work-card-media">
+                      <img
+                        src="data/foto_vd.jpeg"
+                        alt="Videogapher &amp; Editor"
+                        width="900"
+                        height="675"
+                        loading="lazy"
+                        class="work-card-img"
+                        onerror="this.onerror=null;this.src='https://placehold.co/800x600/e5e5e5/111111?text=Videogapher+%26+Editor';"
+                      />
+                      <span class="work-card-badge">02</span>
+                      <div class="work-card-overlay" aria-hidden="true">
+                        <div class="work-card-arrow">
+                          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="7" y1="17" x2="17" y2="7" />
+                            <polyline points="7 7 17 7 17 17" />
+                          </svg>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="work-card-meta">
+                      <h3 class="font-display work-card-title">Videogapher &amp; Editor</h3>
+                      <div class="work-card-sub">
+                        <span>Videographer &amp; Editor</span>
+                        <span aria-hidden="true">&bull;</span>
+                        <span>2024-Now</span>
+                      </div>
+                    </div>
+                  </button>
+                </article>
+                              <article class="work-card" data-project-index="2">
+                  <button
+                    type="button"
+                    class="work-card-trigger"
+                    data-open-project="2"
+                                        aria-label="Lihat detail proyek Web development"
+                  >
+                    <div class="work-card-media">
+                      <img
+                        src="data/foto_code.jpeg"
+                        alt="Web development"
+                        width="900"
+                        height="675"
+                        loading="lazy"
+                        class="work-card-img"
+                        onerror="this.onerror=null;this.src='https://placehold.co/800x600/e5e5e5/111111?text=Web+development';"
+                      />
+                      <span class="work-card-badge">03</span>
+                      <div class="work-card-overlay" aria-hidden="true">
+                        <div class="work-card-arrow">
+                          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="7" y1="17" x2="17" y2="7" />
+                            <polyline points="7 7 17 7 17 17" />
+                          </svg>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="work-card-meta">
+                      <h3 class="font-display work-card-title">Web development</h3>
+                      <div class="work-card-sub">
+                        <span>Web Developer</span>
+                        <span aria-hidden="true">&bull;</span>
+                        <span>2025-Now</span>
+                      </div>
+                    </div>
+                  </button>
+                </article>
+                                                        <article class="work-card" data-project-index="0" aria-hidden="true">
+                  <button
+                    type="button"
+                    class="work-card-trigger"
+                    data-open-project="0"
+                    tabindex="-1"                    aria-label="Lihat detail proyek Fotographer"
+                  >
+                    <div class="work-card-media">
+                      <img
+                        src="data/foto_kmr.jpeg"
+                        alt="Fotographer"
+                        width="900"
+                        height="675"
+                        loading="lazy"
+                        class="work-card-img"
+                        onerror="this.onerror=null;this.src='https://placehold.co/800x600/e5e5e5/111111?text=Fotographer';"
+                      />
+                      <span class="work-card-badge">01</span>
+                      <div class="work-card-overlay" aria-hidden="true">
+                        <div class="work-card-arrow">
+                          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="7" y1="17" x2="17" y2="7" />
+                            <polyline points="7 7 17 7 17 17" />
+                          </svg>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="work-card-meta">
+                      <h3 class="font-display work-card-title">Fotographer</h3>
+                      <div class="work-card-sub">
+                        <span>Fotographer</span>
+                        <span aria-hidden="true">&bull;</span>
+                        <span>2024-Now</span>
+                      </div>
+                    </div>
+                  </button>
+                </article>
+                              <article class="work-card" data-project-index="1" aria-hidden="true">
+                  <button
+                    type="button"
+                    class="work-card-trigger"
+                    data-open-project="1"
+                    tabindex="-1"                    aria-label="Lihat detail proyek Videogapher &amp; Editor"
+                  >
+                    <div class="work-card-media">
+                      <img
+                        src="data/foto_vd.jpeg"
+                        alt="Videogapher &amp; Editor"
+                        width="900"
+                        height="675"
+                        loading="lazy"
+                        class="work-card-img"
+                        onerror="this.onerror=null;this.src='https://placehold.co/800x600/e5e5e5/111111?text=Videogapher+%26+Editor';"
+                      />
+                      <span class="work-card-badge">02</span>
+                      <div class="work-card-overlay" aria-hidden="true">
+                        <div class="work-card-arrow">
+                          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="7" y1="17" x2="17" y2="7" />
+                            <polyline points="7 7 17 7 17 17" />
+                          </svg>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="work-card-meta">
+                      <h3 class="font-display work-card-title">Videogapher &amp; Editor</h3>
+                      <div class="work-card-sub">
+                        <span>Videographer &amp; Editor</span>
+                        <span aria-hidden="true">&bull;</span>
+                        <span>2024-Now</span>
+                      </div>
+                    </div>
+                  </button>
+                </article>
+                              <article class="work-card" data-project-index="2" aria-hidden="true">
+                  <button
+                    type="button"
+                    class="work-card-trigger"
+                    data-open-project="2"
+                    tabindex="-1"                    aria-label="Lihat detail proyek Web development"
+                  >
+                    <div class="work-card-media">
+                      <img
+                        src="data/foto_code.jpeg"
+                        alt="Web development"
+                        width="900"
+                        height="675"
+                        loading="lazy"
+                        class="work-card-img"
+                        onerror="this.onerror=null;this.src='https://placehold.co/800x600/e5e5e5/111111?text=Web+development';"
+                      />
+                      <span class="work-card-badge">03</span>
+                      <div class="work-card-overlay" aria-hidden="true">
+                        <div class="work-card-arrow">
+                          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="7" y1="17" x2="17" y2="7" />
+                            <polyline points="7 7 17 7 17 17" />
+                          </svg>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="work-card-meta">
+                      <h3 class="font-display work-card-title">Web development</h3>
+                      <div class="work-card-sub">
+                        <span>Web Developer</span>
+                        <span aria-hidden="true">&bull;</span>
+                        <span>2025-Now</span>
+                      </div>
+                    </div>
+                  </button>
+                </article>
+                                    </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Section 04/05 : Experience -->
+    <section id="experience" class="experience-section">
+      <div class="container">
+        <div class="section-index-row works-index-row">
+          <span class="section-index">04/05</span>
+        </div>
+
+        <div class="experience-section-header js-reveal-experience">
+          <h2 class="font-display section-display-title text-white text-mask">
+            <span class="text-mask-inner js-text-mask">EXPERIENCE</span>
+          </h2>
+          <p class="experience-section-intro">
+            Ringkasan pengalaman kerja dan organisasi yang pernah dijalani.          </p>
+        </div>
+
+        <div class="experience-columns">
+          <!-- Riwayat Kerja -->
+          <div class="experience-group">
+            <h3 class="experience-group-title">RIWAYAT KERJA</h3>
+            <div class="experience-timeline">
+                              <article class="experience-row">
+                  <div class="experience-row-num">01</div>
+                  <div class="experience-row-main">
+                    <div class="experience-row-top">
+                      <h4 class="experience-row-role">MAGANG / PKL</h4>
+                      <span class="experience-row-period">MARET 2024 - AGUSTUS 2024</span>
+                    </div>
+                    <p class="experience-row-company">
+                      PENOPO WITSO &bull; Jl. Imogiri Tim. Kampung Mendungan No.554, RT.32/RW.11, Giwangan, Kec. Umbulharjo, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55163                    </p>
+                                      </div>
+                </article>
+                              <article class="experience-row">
+                  <div class="experience-row-num">02</div>
+                  <div class="experience-row-main">
+                    <div class="experience-row-top">
+                      <h4 class="experience-row-role">KITCHEN</h4>
+                      <span class="experience-row-period">FREELANCE</span>
+                    </div>
+                    <p class="experience-row-company">
+                      TOAST &bull; TIDAK TETAP                    </p>
+                                      </div>
+                </article>
+                              <article class="experience-row">
+                  <div class="experience-row-num">03</div>
+                  <div class="experience-row-main">
+                    <div class="experience-row-top">
+                      <h4 class="experience-row-role">SPONSORSHIP</h4>
+                      <span class="experience-row-period"></span>
+                    </div>
+                    <p class="experience-row-company">
+                      HUT SMK 2 SEWON &bull; SMK 2 SEWON                    </p>
+                                      </div>
+                </article>
+                              <article class="experience-row">
+                  <div class="experience-row-num">04</div>
+                  <div class="experience-row-main">
+                    <div class="experience-row-top">
+                      <h4 class="experience-row-role">SPONSORSHIP</h4>
+                      <span class="experience-row-period"></span>
+                    </div>
+                    <p class="experience-row-company">
+                      PAMERAN &bull; PENDHOPO ART SPACE                    </p>
+                                      </div>
+                </article>
+                              <article class="experience-row">
+                  <div class="experience-row-num">05</div>
+                  <div class="experience-row-main">
+                    <div class="experience-row-top">
+                      <h4 class="experience-row-role">DOKUMENTASI</h4>
+                      <span class="experience-row-period">FREELANCE</span>
+                    </div>
+                    <p class="experience-row-company">
+                      HUT ORGANISASI &bull; KALIURANG YOGYAKARTA                    </p>
+                                      </div>
+                </article>
+                              <article class="experience-row">
+                  <div class="experience-row-num">06</div>
+                  <div class="experience-row-main">
+                    <div class="experience-row-top">
+                      <h4 class="experience-row-role">DOKUMENTASI</h4>
+                      <span class="experience-row-period">FREELANCE</span>
+                    </div>
+                    <p class="experience-row-company">
+                      WEDDING &bull; KARANGTENGAH BANTUL YOGYAKARTA                    </p>
+                                      </div>
+                </article>
+                              <article class="experience-row">
+                  <div class="experience-row-num">07</div>
+                  <div class="experience-row-main">
+                    <div class="experience-row-top">
+                      <h4 class="experience-row-role">DOKUMENTASI</h4>
+                      <span class="experience-row-period">FREELANCE</span>
+                    </div>
+                    <p class="experience-row-company">
+                      REUNI &bull; KALIURANG YOGYAKARTA                    </p>
+                                      </div>
+                </article>
+                          </div>
+          </div>
+
+          <!-- Organisasi -->
+          <div class="experience-group">
+            <h3 class="experience-group-title">ORGANISASI</h3>
+            <div class="experience-timeline">
+                              <article class="experience-row">
+                  <div class="experience-row-num">01</div>
+                  <div class="experience-row-main">
+                    <div class="experience-row-top">
+                      <h4 class="experience-row-role">DEWAN AMBALAN</h4>
+                      <span class="experience-row-period">2023 - 2024</span>
+                    </div>
+                    <p class="experience-row-company">
+                      SMK 2 SEWON &bull; Yogyakarta                    </p>
+                                      </div>
+                </article>
+                              <article class="experience-row">
+                  <div class="experience-row-num">02</div>
+                  <div class="experience-row-main">
+                    <div class="experience-row-top">
+                      <h4 class="experience-row-role">PALANG MERAH REMAJA</h4>
+                      <span class="experience-row-period">2023 - 2024</span>
+                    </div>
+                    <p class="experience-row-company">
+                      SMK 2 SEWON &bull; Yogyakarta                    </p>
+                                      </div>
+                </article>
+                          </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Section 05/05 : Contact Me -->
+    <section id="contact-section" class="contact-section">
+      <div class="container">
+        <div class="section-index-row">
+          <span class="section-index">05/05</span>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left: Circular Portrait + Name -->
+          <div class="contact-profile js-reveal-contact">
+            <div class="contact-avatar-wrap">
+              <img
+                src="data/foto_me.png"
+                alt="Foto profil Dzaki Adnandaffa"
+                width="480"
+                height="480"
+                loading="lazy"
+                class="contact-avatar"
+                onerror="this.onerror=null;this.src='https://placehold.co/480x480/181818/ffffff?text=PHOTO';"
+              />
+            </div>
+            <h3 class="font-display contact-name text-mask">
+              <span class="text-mask-inner js-text-mask">DZAKI ADNANDAFFA</span>
+            </h3>
+            <p class="contact-subtitle">
+              WEB DEVELOPER &amp; VISUAL CREATOR            </p>
+          </div>
+
+          <!-- Right: CONTACT ME + Social Links -->
+          <div class="contact-info js-reveal-contact">
+            <h2 class="font-display contact-heading text-mask">
+              <span class="text-mask-inner js-text-mask">CONTACT ME</span>
+            </h2>
+
+            <ul class="contact-socials">
+                              <li class="contact-social-row">
+                  <a
+                    href="https://www.instagram.com/dzaki_adnandaffa?utm_source=ig_web_button_share_sheet&amp;dmpr=ZDNlZDc0MzIxNw=="
+                    target="_blank" rel="noopener noreferrer"                    class="contact-social-item"
+                  >
+                    <span class="contact-social-icon" aria-hidden="true">
+                                              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                          <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                          <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                        </svg>
+                                          </span>
+                    <span class="font-display contact-social-handle">
+                      INSTAGRAM                    </span>
+                  </a>
+                </li>
+                              <li class="contact-social-row">
+                  <a
+                    href="https://www.tiktok.com/@dappawwwww"
+                    target="_blank" rel="noopener noreferrer"                    class="contact-social-item"
+                  >
+                    <span class="contact-social-icon" aria-hidden="true">
+                                              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                          <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z" />
+                        </svg>
+                                          </span>
+                    <span class="font-display contact-social-handle">
+                      TIk TOK                    </span>
+                  </a>
+                </li>
+                              <li class="contact-social-row">
+                  <a
+                    href="https://www.youtube.com/@dzakiadnandaffa477"
+                    target="_blank" rel="noopener noreferrer"                    class="contact-social-item"
+                  >
+                    <span class="contact-social-icon" aria-hidden="true">
+                                              <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
+                          <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-5.8.5-5.8s0-3.9-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z" />
+                        </svg>
+                                          </span>
+                    <span class="font-display contact-social-handle">
+                      YOUTUBE                    </span>
+                  </a>
+                </li>
+                              <li class="contact-social-row">
+                  <a
+                    href="mailto:adnandaffa04@gmail.com"
+                                        class="contact-social-item"
+                  >
+                    <span class="contact-social-icon" aria-hidden="true">
+                                              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <rect x="2" y="4" width="20" height="16" rx="2" />
+                          <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                        </svg>
+                                          </span>
+                    <span class="font-display contact-social-handle">
+                      EMAIL                    </span>
+                  </a>
+                </li>
+                          </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 7. Footer Section -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-signature-wrap">
+        <div class="font-display footer-signature text-mask" aria-hidden="true">
+          <span class="text-mask-inner js-text-mask">DAPPA</span>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 DAPPA</span>
+        <span>OPEN FOR FREELANCE WORK</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Contact / Hire Me Modal -->
+  <div
+    id="contactModal"
+    class="modal-backdrop"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="contactModalTitle"
+    hidden
+  >
+    <div class="modal-card modal-card-sm">
+      <button type="button" class="modal-close-btn" data-close-contact aria-label="Tutup modal kontak">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+
+      <span class="modal-eyebrow">PROJECT INQUIRY</span>
+      <h3 id="contactModalTitle" class="font-display modal-title">HIRE ME</h3>
+
+      <form id="contactForm" class="contact-form" novalidate>
+        <div class="form-field">
+          <label for="contactName" class="form-label">Nama Anda</label>
+          <input id="contactName" name="name" type="text" required placeholder="Nama lengkap atau perusahaan" class="form-input" />
+        </div>
+        <div class="form-field">
+          <label for="contactChannel" class="form-label">Email / WhatsApp</label>
+          <input id="contactChannel" name="contact" type="text" required placeholder="email@domain.com atau +62..." class="form-input" />
+        </div>
+        <div class="form-field">
+          <label for="contactDetails" class="form-label">Detail Proyek</label>
+          <textarea id="contactDetails" name="details" rows="3" required placeholder="Ceritakan singkat tentang produk, timeline, dan kebutuhan teknis Anda..." class="form-input form-textarea"></textarea>
+        </div>
+
+        <div id="contactError" class="form-error" role="alert" hidden></div>
+
+        <button type="submit" id="contactSubmitBtn" class="btn-submit gsap-magnetic">
+          <span class="btn-submit-label">Kirim Pesan Proyek</span>
+        </button>
+      </form>
+
+      <div id="contactSuccess" class="contact-success" hidden>
+        <div class="success-icon" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12" />
+          </svg>
+        </div>
+        <h4 class="font-display success-title">Pesan Terkirim!</h4>
+        <p id="contactSuccessMsg" class="success-desc">Matthew akan segera menghubungi Anda dalam 1x24 jam kerja.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Project Detail Preview Modal -->
+  <div
+    id="projectModal"
+    class="modal-backdrop"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modalProjectTitle"
+    hidden
+  >
+    <div class="modal-card modal-card-lg">
+      <button type="button" class="modal-close-btn modal-close-floating" data-close-project aria-label="Tutup pratinjau proyek">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+
+      <div class="project-modal-media">
+        <img id="modalProjectImg" src="" alt="Pratinjau proyek" width="900" height="506" class="project-modal-img" />
+      </div>
+
+      <div class="project-modal-body">
+        <div class="project-modal-meta">
+          <span id="modalProjectCategory">CATEGORY</span>
+          <span id="modalProjectYear">2025</span>
+        </div>
+        <h3 id="modalProjectTitle" class="font-display project-modal-title">PROJECT</h3>
+        <p id="modalProjectDesc" class="project-modal-desc"></p>
+        <div class="project-modal-footer">
+          <button type="button" class="btn-text-muted" data-close-project>Tutup</button>
+          <button type="button" id="discussSimilarBtn" class="btn-dark-pill gsap-magnetic">
+            Diskusikan Proyek Serupa
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    window.PORTFOLIO_DATA = {"projects":[{"id":"01","title":"Fotographer","category":"Fotographer","year":"2024-Now","image":"data/foto_kmr.jpeg","desc":"Fotografer profesional yang mengabadikan momen dengan presisi tinggi, memanfaatkan pencahayaan, komposisi, dan teknik pasca-produksi untuk menghasilkan karya visual yang memukau."},{"id":"02","title":"Videogapher & Editor","category":"Videographer & Editor","year":"2024-Now","image":"data/foto_vd.jpeg","desc":"Videographer yang berfokus menciptakan cerita visual yang hidup, sinematik, dan berkarakter melalui lensa kamera. Dengan perhatian tinggi pada detail komposisi, pencahayaan, dan pergerakan kamera, ia menghadirkan rekaman yang tidak hanya estetis secara visual, tetapi juga mampu menyampaikan pesan dan emosi dengan tepat. Baik untuk kebutuhan brand, dokumentasi event, maupun konten kreatif, ia siap membantu mengubah setiap momen menjadi karya visual yang berkesan dan profesional."},{"id":"03","title":"Web development","category":"Web Developer","year":"2025-Now","image":"data/foto_code.jpeg","desc":"Web App Developer yang berfokus merancang dan membangun aplikasi web yang fungsional, responsif, dan modern. Dengan menggabungkan logika pemrograman yang terstruktur dan perhatian pada pengalaman pengguna (user experience), ia menghadirkan solusi digital yang cepat, andal, serta mudah digunakan. Baik untuk kebutuhan bisnis, brand, maupun proyek kreatif, ia siap membantu menerjemahkan setiap ide menjadi platform web yang rapi secara sistem dan siap berkembang."}]};
+  </script>
+</body>
+</html>
